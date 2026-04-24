@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Devoir DataNovA & Compétences GitHub</title>
+</head>
+<body>
+
+  <h1>Partie 1 — Analyse de l'entreprise DataNovA</h1>
+
+  <h2>Question 1.1 — Données et risques</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>Donnée</th><th>Sensibilité</th><th>Justification</th></tr>
+    <tr><td>Nom, prénom</td><td>Normale</td><td>Identifie une personne sans info médicale.</td></tr>
+    <tr><td>Date de naissance</td><td>Sensible</td><td>Permet de déduire l’âge, risque d’usurpation.</td></tr>
+    <tr><td>Numéro SS</td><td>Très sensible</td><td>Identifiant unique protégé par le RGPD.</td></tr>
+    <tr><td>Historique médical</td><td>Très sensible</td><td>Données de santé, article 9 RGPD.</td></tr>
+    <tr><td>Identifiants de connexion</td><td>Sensible</td><td>Peuvent compromettre la sécurité.</td></tr>
+  </table>
+
+  <h2>Question 1.2 — Réglementations</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>Réglementation</th><th>Application</th><th>Exigences</th></tr>
+    <tr><td>RGPD</td><td>Traitement de données personnelles européennes.</td><td>Sécuriser, informer, consentement, droit d’effacement.</td></tr>
+    <tr><td>NIS 2</td><td>Service numérique santé = secteur critique.</td><td>Mesures de cybersécurité, gestion et signalement d’incidents.</td></tr>
+  </table>
+
+  <h1>Partie 2 — Compétences & GitHub</h1>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>Compétence</th><th>Ce que je sais faire</th><th>Preuve GitHub</th></tr>
+    <tr><td>Git / versionnage</td><td>Branches, commits clairs, merges sans conflit.</td><td>Repo : <code>DataNovA‑SLAM</code></td></tr>
+    <tr><td>Flask / déploiement</td><td>API locale testée avec Postman.</td><td><code>backend/app.py</code></td></tr>
+    <tr><td>Support / incidents</td><td>Procédure erreur 500 documentée.</td><td><code>support_procedure.md</code></td></tr>
+    <tr><td>Projet / Kanban</td><td>Suivi des tâches via GitHub Projects.</td><td>Onglet Projects</td></tr>
+    <tr><td>Veille / README</td><td>Documentation claire du projet.</td><td><code>README.md</code></td></tr>
+    <tr><td>Conformité / sécurité</td><td>Protection des clés API, licence MIT.</td><td><code>.env.example</code>, <code>LICENSE</code></td></tr>
+  </table>
+
+  <h1>Boîte noire — Questions B1 à B3</h1>
+
+  <p><strong>B1 :</strong> Repo : <a href="https://github.com/hakim/DataNovA-SLAM">DataNovA‑SLAM</a> — fichier : <code>backend/app.py</code>.  
+  Contient les routes Flask et la logique métier principale.</p>
+
+  <p><strong>B2 :</strong> Erreur 500 entre React et Flask, corrigée en ajoutant la clé API manquante dans <code>.env</code> (ligne 42 : <code>create_patient()</code>).</p>
+
+  <p><strong>B3 :</strong> Livrable : <code>.gitignore</code> et <code>.env.example</code> à la racine du repo.  
+  Protègent les secrets et assurent la conformité RGPD.</p>
+
+  <h1>Partie 3 — Lettre de motivation technique</h1>
+
+  <p><strong>Madame, Monsieur,</strong></p>
+  <p>Étudiant Etienne Magnac 18 ans en BTS SIO SLAM, je souhaite rejoindre DataNovA pour mon stage. Votre projet de santé numérique correspond à mes compétences en <strong>Flask</strong>, <strong>React</strong> et <strong>RGPD</strong>. J’ai travaillé sur un assistant IA pour la rédaction d’ordonnances et sur la sécurisation des données via fichiers .env et licences MIT. Rigoureux et motivé, je veux contribuer à la mise en production de votre plateforme tout en renforçant mes compétences en IA et cybersécurité.</p>
+  <p><strong>Veuillez agréer, Madame, Monsieur, mes salutations distinguées.</strong></p>
+    <h1>Auto-évaluation finale</h1>
+
+<img src="auto-evaluation.jpg" alt="Auto-évaluation finale" width="450">
+
+
+</body>
+</html>
+<h1>Déclaration d’usage de l’IA</h1>
+
+<p><strong>☑ J’ai utilisé l’IA.</strong></p>
+
+<p><strong>Quel outil IA avez-vous utilisé ?</strong><br>
+J’ai utilisé ChatGPT.</p>
+
+<p><strong>Pour quelle(s) partie(s) l’avez-vous utilisé ?</strong><br>
+Principalement pour corriger des fautes d’orthographe et reformuler certaines phrases et effectuer quelques petites recherches pour clarifier des certaines notions que je ne comprenais pas.</p>
+
+<p><strong>Qu’avez-vous modifié, corrigé ou rejeté par rapport à ce que l’IA vous a proposé ?</strong><br>
+L’IA a reformulé certaines de mes phrases pour qu’elles soient plus claires et mieux structurées. J’ai gardé uniquement les reformulations utiles et j’ai ajusté le reste selon mes propres mots un peu baché.</p>
+
